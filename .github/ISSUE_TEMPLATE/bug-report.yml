@@ -1,0 +1,19 @@
+name: Report a problem
+description: Report an issue with Backup Verify using sample files.
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Use sample folder names and data. Remove personal file names and paths from screenshots and reports.
+  - type: input
+    id: version
+    attributes:
+      label: App version and Windows version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include file formats, what happened, and what you expected.
+    validations:
+      required: true
