@@ -27,3 +27,7 @@ The app reads files from the folders you select. Press **F1** for the guide to f
 **[Download the portable AFRF Backup Verify 0.1.1 ZIP](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.1.1/AFRF-Backup-Verify-0.1.1-win-x64.zip)** · [Release notes and SHA-256 checksum](https://github.com/afrfuniverse/afrf-backup-verify/releases/tag/v0.1.1)
 
 Extract all files into a folder and run **AFRF.BackupVerify.exe**. The GitHub executable is unsigned.
+
+## License
+
+See the [software license](LICENSE.txt) for the portable build and the terms that apply to the Microsoft Store edition.

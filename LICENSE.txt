@@ -1,0 +1,11 @@
+AFRF Backup Verify - Software License and Copyright Notice
+
+Copyright (c) 2026 Alireza Foroughifar. All rights reserved in the original application, documentation, and media authored by the publisher.
+
+You may install and use the portable build obtained from this repository's GitHub Releases free of charge for personal use or internal business operations. You may keep backup copies.
+
+Use of the Microsoft Store edition is governed by the terms supplied with that download or, where no separate terms are supplied, by the Microsoft Standard Application License Terms.
+Microsoft Store: https://apps.microsoft.com/detail/9MVT2078XCW2
+Standard Application License Terms: https://www.microsoft.com/en-us/servicesagreement
+
+Third-party components are governed by their own licenses. Applicable statutory rights remain in effect.
