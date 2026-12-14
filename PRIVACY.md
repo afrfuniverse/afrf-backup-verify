@@ -1,15 +1,19 @@
 # AFRF Backup Verify Privacy Policy
 
-Publisher Alireza Foroughifar. Effective November 24, 2026.
+Publisher Alireza Foroughifar. Version 0.2.0.
 
-## Local file access
+## Local checks
 
-The app reads the names, relative paths, and content of files in folders you choose. It uses that information to compare copies, check supported formats for damage, and display results. Your chosen folders and results stay in the app session. The app uses no account, ads, tracking, or publisher telemetry. It does not send file content, names, or reports to the publisher.
+The app reads the folders you choose and compares relative paths and SHA-256 hashes. It checks supported file structures and can check whether a local shortcut target exists inside the selected folder. It does not launch shortcuts, repair, move or delete files. Windows can contact a file server if you choose a network folder. The app has no user account, advertising or publisher telemetry.
 
-## Reports
+## Local settings and scan history
 
-If you choose **Save CSV**, the app writes a new report to the location you select. Reports include relative file paths, verification statuses, and details about the checks. You control who can access the report and when to delete it. File names or archive entry names can contain personal information.
+Language, appearance, optional company name and logo, and profiles you explicitly save are stored under your Windows user profile. Saved profiles include selected paths and filters. Scan history is off by default. When enabled it keeps up to 100 summaries with counts, times, mode and a fingerprint of the scan configuration. You can clear history and remove individual profiles in the app. Disabling history stops new entries.
 
-## External links and questions
+## Snapshots and reports
 
-Links in **About** open in your browser. The linked websites apply their own privacy policies. To contact the publisher, use the profiles in the app or the public support page. Keep private file names, reports, and backup data out of public posts. [Developer profile](https://github.com/afrfuniverse) · [Support](https://github.com/afrfuniverse/afrf-backup-verify/issues)
+Snapshots contain relative paths, times, sizes, hashes, rules and check results. They cannot restore files. Reports may contain sensitive file names, fingerprints and branding. These files and settings are not encrypted by the app. Save them outside the folders being checked and share them only with trusted recipients. Keep a trusted copy of each snapshot.
+
+## Support
+
+About links open in your browser. The destination site's privacy policy applies. Please omit private files, paths, snapshots and reports from [public support requests](https://github.com/afrfuniverse/afrf-backup-verify/issues).
