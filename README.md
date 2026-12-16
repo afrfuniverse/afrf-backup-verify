@@ -4,7 +4,7 @@
 
 Compare a backup with the original folder, or check it against a saved SHA-256 snapshot after disconnecting the original drive. AFRF Backup Verify runs locally on Windows 11 x64. It reads the files you select and leaves them in place.
 
-[**Download 0.2.0 for Windows**](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.2.0/AFRF-Backup-Verify-0.2.0-win-x64.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9MVT2078XCW2) · [راهنمای فارسی](#فارسی) · [Privacy](PRIVACY.md) · [Support](https://github.com/afrfuniverse/afrf-backup-verify/issues/new/choose)
+[**Download 0.2.0 for Windows**](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.2.0/AFRF-Backup-Verify-0.2.0-win-x64.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9MVT2078XCW2) · [راهنمای فارسی](#فارسی) · [Privacy](PRIVACY.md) · [Support](https://github.com/afrfuniverse/afrf-backup-verify/issues/new/choose) · [💖 Sponsor my work](https://github.com/sponsors/afrfuniverse)
 
 ![Backup Verify 0.2.0 showing the four scan modes and snapshot instructions](screenshots/0.2.0/home.png)
 
