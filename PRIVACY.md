@@ -1,6 +1,6 @@
 # AFRF Backup Verify Privacy Policy
 
-Publisher Alireza Foroughifar. Version 0.2.0.
+Publisher Alireza Foroughifar. This policy covers versions 0.2.0 and 0.3.0.
 
 ## Local checks
 
@@ -12,7 +12,7 @@ Language, appearance, optional company name and logo, and profiles you explicitl
 
 ## Snapshots and reports
 
-Snapshots contain relative paths, times, sizes, hashes, rules and check results. They cannot restore files. Reports may contain sensitive file names, fingerprints and branding. These files and settings are not encrypted by the app. Save them outside the folders being checked and share them only with trusted recipients. Keep a trusted copy of each snapshot.
+Snapshots contain relative paths, times, sizes, hashes, rules and check results. They cannot restore files. Reports may contain sensitive file names, fingerprints and branding. In version 0.3.0, a report showing a possible move or rename can include both relative paths even if a filter hides one of the two rows. These files and settings are not encrypted by the app. Save them outside the folders being checked and share them only with trusted recipients. Keep a trusted copy of each snapshot.
 
 ## Support
 
