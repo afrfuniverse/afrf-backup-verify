@@ -4,9 +4,18 @@
 
 Compare a backup with the original folder, or check it against a saved SHA-256 snapshot after disconnecting the original drive. AFRF Backup Verify runs locally on Windows 11 x64. It reads the files you select and leaves them in place.
 
-[**Download 0.2.0 for Windows**](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.2.0/AFRF-Backup-Verify-0.2.0-win-x64.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9MVT2078XCW2) · [راهنمای فارسی](#فارسی) · [Privacy](PRIVACY.md) · [Support](https://github.com/afrfuniverse/afrf-backup-verify/issues/new/choose) · [💖 Sponsor my work](https://github.com/sponsors/afrfuniverse)
+[**Download 0.4.0 for Windows**](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.4.0/AFRF-Backup-Verify-0.4.0-win-x64.zip) · [Microsoft Store](https://apps.microsoft.com/detail/9MVT2078XCW2) · [راهنمای فارسی](#فارسی) · [Privacy](PRIVACY.md) · [Support](https://github.com/afrfuniverse/afrf-backup-verify/issues/new/choose) · [💖 Sponsor my work](https://github.com/sponsors/afrfuniverse)
 
-![Backup Verify 0.2.0 showing the four scan modes and snapshot instructions](screenshots/0.2.0/home.png)
+![Reviewing duplicate groups in the backup, including the relative paths of three matching files](screenshots/0.4.0/en.png)
+
+## Review duplicates in 0.4.0
+
+1. Run **Inspect one folder** or one of the other scan modes. Select **Review duplicates** in the scan summary.
+2. When comparing folders, choose **Original folder** or **Backup folder**. Each side is grouped independently. A file with just one original and one backup will not appear as a duplicate. With a saved snapshot, only the live backup counts.
+3. Filter by minimum file size and sort by repeated bytes or number of files. Search by a partial name or hash to keep all members of matching groups together.
+4. Select a group to review its paths, modification times and SHA-256. **Copy paths** sends the selected group’s relative paths to the clipboard. **Export groups** lists all members of the groups shown in Excel, CSV or HTML.
+
+Only nonempty files with the same size and SHA-256 qualify. The review skips shortcuts, incomplete reads and files with health warnings. Repeated bytes count all but one file per group. Hard links or compression may reduce the actual disk space used. The app never decides which copy to keep and never removes files.
 
 ## Choose a scan
 
@@ -27,7 +36,8 @@ A snapshot contains relative names, sizes, timestamps and hashes. Keep a trusted
 
 - **Match rate** compares SHA-256 hashes at matching relative paths. A backup-only file appears separately. Two identical copies can both be damaged, so check the file health column as well.
 - **File health** includes PNG and ZIP checksums, supported Office and OpenDocument containers, and basic structural markers for PDF, JPEG, BMP, GIF and WebP. Large or encrypted archives may get a limited check. A successful check cannot guarantee that every page or image will open.
-- **Duplicates** group nonempty files with matching content in the backup or the single folder. The repeated byte count is an estimate. No files are removed.
+- **Duplicates** in the summary reflect the backup or the single folder. The group review also covers the original in Compare folders.
+- **Possible move or rename** pairs an original-only path with a backup-only path when the size and unique SHA-256 match. This is a clue. Both rows keep their original result and the match rate stays unchanged.
 - **Shortcuts** are never launched. Only supported local targets inside the selected folder are checked. External and unsupported targets are marked unchecked.
 
 Double-click a row to compare both hashes. **Export results** saves the filtered list outside the scanned folders. Excel, CSV and HTML include full relative paths and hashes. PDF provides a printable summary of up to 5,000 rows with shortened paths. Add a company name and logo in Settings for PDF, HTML and Excel reports.
@@ -36,11 +46,13 @@ Optional history keeps up to 100 summaries on your PC. Select a row to compare i
 
 ## Interface languages
 
-Screenshots use synthetic test files. [English](screenshots/0.2.0/results.png) · [فارسی](screenshots/0.2.0/fa.png) · [Türkçe · dark theme](screenshots/0.2.0/tr.png) · [Русский](screenshots/0.2.0/ru.png) · [العربية](screenshots/0.2.0/ar.png)
+Screenshots use synthetic test files. [English](screenshots/0.4.0/en.png) · [فارسی](screenshots/0.4.0/fa.png) · [Türkçe · dark theme](screenshots/0.4.0/tr.png) · [Русский](screenshots/0.4.0/ru.png) · [العربية](screenshots/0.4.0/ar.png)
+
+Earlier scan views from 0.2.0 · [Home](screenshots/0.2.0/home.png) · [English](screenshots/0.2.0/results.png) · [فارسی](screenshots/0.2.0/fa.png) · [Türkçe · dark theme](screenshots/0.2.0/tr.png) · [Русский](screenshots/0.2.0/ru.png) · [العربية](screenshots/0.2.0/ar.png)
 
 ## GitHub download
 
-[Portable ZIP for Windows 11 x64](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.2.0/AFRF-Backup-Verify-0.2.0-win-x64.zip) · [SHA-256 checksum](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.2.0/SHA256SUMS.txt) · [Release notes](https://github.com/afrfuniverse/afrf-backup-verify/releases/tag/v0.2.0)
+[Portable ZIP for Windows 11 x64](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.4.0/AFRF-Backup-Verify-0.4.0-win-x64.zip) · [SHA-256 checksum](https://github.com/afrfuniverse/afrf-backup-verify/releases/download/v0.4.0/SHA256SUMS.txt) · [Release notes](https://github.com/afrfuniverse/afrf-backup-verify/releases/tag/v0.4.0)
 
 Extract the entire ZIP into a new folder and run **AFRF.BackupVerify.exe**. The portable build is unsigned and includes the Windows desktop runtime. The [Microsoft Store](https://apps.microsoft.com/detail/9MVT2078XCW2) distributes its approved version separately.
 
@@ -56,6 +68,10 @@ Extract the entire ZIP into a new folder and run **AFRF.BackupVerify.exe**. The 
 
 ۳. برای دیدن فایل‌های مفقود، تغییریافته یا تکراری روی کارت مربوطه بزنید. با دوبار کلیک روی هر فایل، اثر انگشت آن را می‌بینید.
 
+۴. برای یافتن فایل‌های تکراری، «مرور تکراری‌ها» را از خلاصهٔ اسکن باز کنید. در مقایسهٔ پوشه‌ها، مسیر اصلی و بکاپ جداگانه بررسی می‌شوند. جست‌وجوی نام یا اثر انگشت، همهٔ اعضای گروه منطبق را نشان می‌دهد. «کپی مسیرها» مسیرهای نسبی گروه انتخاب‌شده را کپی می‌کند و «خروجی گروه‌ها» تمام گروه‌های نمایش‌داده‌شده را در Excel، CSV یا HTML ذخیره می‌کند.
+
+فایل‌های خالی، میان‌برها و موارد دارای هشدار یا خواندن ناقص کنار گذاشته می‌شوند. حجم تکراری یک برآورد است. برنامه فایلی را حذف یا جابه‌جا نمی‌کند. [تصویر مرور تکراری‌ها](screenshots/0.4.0/fa.png)
+
 شناسنامه امکان بازیابی فایل ندارد. حتی اگر درصد تطابق ۱۰۰ باشد، هشدارهای سلامت فایل را هم بخوانید. تاریخچه اختیاری است و گزارش‌ها ممکن است حاوی نام پرونده‌های خصوصی باشند.
 
 [نمای فارسی برنامه](screenshots/0.2.0/fa.png) · [دانلود از استور](https://apps.microsoft.com/detail/9MVT2078XCW2)
@@ -64,6 +80,6 @@ Extract the entire ZIP into a new folder and run **AFRF.BackupVerify.exe**. The 
 
 ## Previous version and license
 
-[0.1.1 release](https://github.com/afrfuniverse/afrf-backup-verify/releases/tag/v0.1.1) · [Earlier demo](https://youtu.be/AWULw6d47NA) · [Earlier screenshot](screenshots/backup-results.png)
+[0.2.0 release](https://github.com/afrfuniverse/afrf-backup-verify/releases/tag/v0.2.0) · [0.1.1 release](https://github.com/afrfuniverse/afrf-backup-verify/releases/tag/v0.1.1) · [Earlier demo](https://youtu.be/AWULw6d47NA) · [Earlier screenshot](screenshots/backup-results.png)
 
 See the [software license](LICENSE.txt) for the portable build and Microsoft Store edition.
